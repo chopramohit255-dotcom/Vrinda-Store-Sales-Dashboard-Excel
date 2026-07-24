@@ -30,7 +30,8 @@ This project analyzes the annual sales performance of Vrinda Store using Microso
 
 ## 📷 Dashboard Preview
 
-<img width="1581" height="702" alt="Screenshot 2026-07-20 202306" src="https://github.com/user-attachments/assets/b5b3c4d8-13f7-4c80-bc66-c0625b233a01" />
+<img width="1806" height="691" alt="Screenshot 2026-07-24 181338" src="https://github.com/user-attachments/assets/d836a597-c91a-41ab-bbe2-3cc54a1772f2" />
+
 
 
 ---
